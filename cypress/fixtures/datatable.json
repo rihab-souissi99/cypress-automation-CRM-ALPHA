@@ -1,0 +1,108 @@
+{
+    "validdata": {
+        "nom": "mandataire",
+        "roles": "Mandataire",
+        "statut": "Inactif"
+    },
+    "trie": {
+        "colonename": "Nom"
+    },
+    "searchdataClient": {
+        "nom": "client",
+        "telephone": "+33612345678",
+        "statut": "Inactif"
+    },
+    "searchdataFinanceur": {
+        "libelle": "Banque Populaire",
+        "type": "FACTOR",
+        "contactList": "Aucun contact"
+    },
+    "trieFinanceur": {
+        "columns": [
+            {
+                "name": "Date de modification",
+                "order": "desc"
+            },
+            {
+                "name": "Type",
+                "order": "asc"
+            }
+        ]
+    },
+    "searchdataContactFinanceur": {
+        "zoneGéo": "Occitanie",
+        "rémuniration": 6,
+        "plafond": 8000
+    },
+    "trieContactFinanceur": {
+        "columns": [
+            {
+                "name": "Email",
+                "order": "desc"
+            },
+            {
+                "name": "Fonction",
+                "order": "asc"
+            },
+            {
+                "name": "Plafond (€)",
+                "order": "desc"
+            }
+        ]
+    },
+    "searchdataPartenaire": {
+        "email": "partenaire",
+        "fonction": "Agent financeur",
+        "financeur": "Banque Populaire"
+    },
+    "triePartenaire": {
+        "columns": [
+            {
+                "name": "Email",
+                "order": "desc"
+            },
+            {
+                "name": "Fonction",
+                "order": "asc"
+            },
+            {
+                "name": "Financeur",
+                "order": "desc"
+            }
+        ]
+    },
+     "searchdataLog": {
+        "utilisateur": "Administrateur",
+        "fonction": "Mandataire",
+        "objet": "Administrateur",
+        "typeObjet": "Mandataire",
+        "message": "Administrateur"
+    },
+    "searchdatainvalidLog": {
+        "utilisateur": " ",
+        "fonction": "Mandatairesss",
+        "objet": " ",
+        "typeObjet": "Administrateursss",
+        "message": "123"
+    },
+    "trieLog": {
+        "columns": [
+            {
+                "name": "Utilisateur",
+                "order": "desc"
+            },
+            {
+                "name": "Fonction",
+                "order": "asc"
+            },
+            {
+                "name": "Objet",
+                "order": "desc"
+            },
+            {
+                "name": "Type d'objet",
+                "order": "desc"
+            }
+        ]
+    }
+}

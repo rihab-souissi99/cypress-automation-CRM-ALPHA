@@ -1,0 +1,62 @@
+{
+    "validdata": {
+        "prenom": "Marine",
+        "nom": "Dupont",
+        "email": "administrateur@example.com",
+        "telephone": "0612345678",
+        "AdressePostale": "75012",
+        "formationContinue": "Marketing Digital2025",
+        "carteVisite": "directeur",
+        "numserieordinateur": "SN1234567890"
+    },
+    "invaliddata": {
+        "prenom": " ",
+        "nom": " ",
+        "email": "marine.dupontexample",
+        "telephone": "06123",
+        "AdressePostale": "122",
+        "formationContinue": " ",
+        "carteVisite": " ",
+        "numserieordinateur": "SN"
+    },
+    "existemailadmin": {
+         "nom": "Dupont",
+        "prenom": "Marine",
+        "email": "superadmin@example.com",
+        "telephone": "0612345678",
+        "AdressePostale": "75012",
+        "formationContinue": "Marketing Digital2025",
+        "carteVisite": "directeur",
+        "numserieordinateur": "SN1234567890"
+    },
+    "empty": {
+        "nom": " ",
+        "prenom": " ",
+        "email": " ",
+        "telephone": " ",
+        "AdressePostale": " ",
+        "formationContinue": " ",
+        "carteVisite": " ",
+        "numserieordinateur": " "
+    },
+    "inactiveadmin": {
+         "nom": "Dupont",
+        "prenom": "inactive",
+        "email": "inactiveuser6@example.com",
+        "telephone": "0612345678",
+        "AdressePostale": "75012",
+        "formationContinue": "Marketing Digital2025",
+        "carteVisite": "directeur",
+        "numserieordinateur": "SN1234567890"
+    },
+    "editvalidadmin": {
+         "nom": "Test",
+        "prenom": "Xper",
+        "email": "xper@example.com",
+        "telephone": "0712345600",
+        "AdressePostale": "78925",
+        "formationContinue": "Design",
+        "carteVisite": "FRC",
+        "numserieordinateur": "BN1234567330"
+    }
+}

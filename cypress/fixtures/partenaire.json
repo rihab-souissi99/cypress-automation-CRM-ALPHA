@@ -1,0 +1,71 @@
+{
+  "fonctionValid": {
+    "libelle": "Directeur",
+    "statut": "Actif"
+  },
+  "fonctionInvalid": {
+    "libelle": "                          ",
+    "statut": "Actif"
+  },
+  "emptyfonction": {
+    "libelle": " ",
+    "statut": " "
+  },
+  "editfonctionValid": {
+    "libelle": "Directeur",
+    "statut": "Actif"
+  },
+  "editfonctionexist": {
+    "libelle": "Agent financeur",
+    "statut": "Actif"
+  },
+  "inactivefonction": {
+    "libelle": "Directeur",
+    "statut": "Inactif"
+  },
+  "partenaireValid": {
+    "prenom": "Jean",
+    "nom": "Dupont",
+    "email": "jean.dupont@exemple.com",
+    "statut": "Actif",
+    "telephone": "0123456789",
+    "fonction": "Agent financeur",
+    "financeur": "Banque Populaire"
+  },
+  "partenaireInvalid": {
+    "prenom": " ",
+    "nom": "  ",
+    "email": "jean.exemple",
+    "statut": "Actif",
+    "telephone": "012",
+    "fonction": " ",
+    "financeur": " "
+  },
+  "emptypartenaire": {
+    "prenom": " ",
+    "nom": "  ",
+    "email": " ",
+    "statut": "Actif",
+    "telephone": " ",
+    "fonction": " ",
+    "financeur": " "
+  },
+  "inactivepartenaire": {
+    "prenom": "felip",
+    "nom": "belik",
+    "email": "jean.dupont@exemple.com",
+    "statut": "Inactif",
+    "telephone": "012gg",
+    "fonction": "Agent financeur",
+    "financeur": "Banque Populaire"
+  },
+  "editpartenaireValid": {
+    "prenom": "mellon",
+    "nom": "afrd",
+    "email": "jean.dupont@exemple.com",
+    "statut": "Actif",
+    "telephone": "0123456789",
+    "fonction": "Agent financeur",
+    "financeur": "Banque Populaire"
+  }
+}

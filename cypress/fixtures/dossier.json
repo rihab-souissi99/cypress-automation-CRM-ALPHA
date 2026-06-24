@@ -1,0 +1,31 @@
+{
+  "validdata": {
+    "fichiers": [
+      "img/testPNG.png",
+      "img/safe-pdf.pdf",
+      "img/testJPG.jpg"
+     
+      
+      
+    ]
+  },
+  "invalidTaillefichier": {
+    "fichiers": "img/10mb.pdf"
+  },
+  "invalidTypeFichier": {
+    "fichiers": "img/testExcle.xls"
+  },
+  "renameFichier": {
+    "Nomfichiers": 
+         "fichier 2"    
+  },
+  "samefileName": {
+    "Nomfichiers":  "fichier test"
+  },
+   "emptyfileName": {
+    "Nomfichiers": " "
+  },
+   "existFileName": {
+    "Nomfichiers": "testPNG"
+  }
+}

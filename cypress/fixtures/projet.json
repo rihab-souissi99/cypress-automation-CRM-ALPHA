@@ -1,0 +1,28 @@
+{
+    "validaData": {
+        "nomProjet": "Projet Test",
+        "DeminationSociale": "ÉcoTech Innov"
+      
+    },
+    "invalidaData": {
+        "nomProjet": " ",
+        "client": " ",
+        "responsable": " ",
+        "secteurActivite": " ",
+        "provenance": " ",
+        "DeminationSociale": " ",
+        "siren": "1234",
+        "dateLancement": "2025-08-30",
+        "dateCloture": "2025-08-02",
+        "besoins": " ",
+        "montantInvestGlobal": "test1234",
+        "montantApportPersonnel": "test1234",
+        "beneficeAides": "Oui",
+        "detailsBesoins": " ",
+        "banqueProfessionnel": " ",
+        "banquPrive": " ",
+        "revenusActivite": "test1234",
+        "autresRevenusNet": "test1234",
+        "commentaire": " "
+    }
+}

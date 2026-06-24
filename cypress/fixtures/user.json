@@ -1,0 +1,114 @@
+{
+  "validdata": {
+    "email": "superadmin@example.com",
+    "password": "Admin123@"
+  },
+  "validemail": {
+    "email": "superadmin@example.com",
+    "password": "Admin"
+  },
+  "validpassword": {
+    "email": "superadmin@examplecom",
+    "password": "Admin123@"
+  },
+  "inexistemail": {
+    "email": "inexistEmail@example.com",
+    "password": "Admin123@"
+  },
+  "invalidemailformat": {
+    "email": "invalidemail@dd",
+    "password": "Admin123@"
+  },
+  "invalidpassword": {
+    "email": "superadmin@example.com",
+    "password": "123456"
+  },
+  "emptydata": {
+    "email": " ",
+    "password": " "
+  },
+  "inactiveuser": {
+    "email": "user-inactive@example.com",
+    "password": "Admin123@"
+  },
+  "validdataresetpasswod": {
+    "newpassword": "Admin123@",
+    "confirmpassword": "Admin123@"
+  },
+  "invaliddataresetpasswod": {
+    "newpassword": "Admin123@",
+    "confirmpassword": "Test123@"
+  },
+  "invalidnewpassword": {
+    "newpassword": "123",
+    "confirmpassword": "123"
+  },
+  "invalidpasswordchiffre": {
+    "newpassword": "Admin@",
+    "confirmpassword": "Admin@"
+  },
+  "invalidpasswordmajuscule": {
+    "newpassword": "admin123@",
+    "confirmpassword": "admin123@"
+  },
+  "invalidpasswordminuscule": {
+    "newpassword": "ADMIN123@",
+    "confirmpassword": "ADMIN123@"
+  },
+  "invalidpasswordspeciaux": {
+    "newpassword": "Admin123",
+    "confirmpassword": "Admin123"
+  },
+  "emptyconfirmpassword": {
+    "newpassword": "Admin123!",
+    "confirmpassword": " "
+  },
+  "emptynewpassword": {
+    "newpassword": " ",
+    "confirmpassword": "Admin123!"
+  },
+  "emptypasswords": {
+    "newpassword": " ",
+    "confirmpassword": " "
+  },
+  "superadmin": {
+    "email": "superadmin@example.com",
+    "password": "Admin123@"
+  },
+  "admin": {
+    "nom": "administrateur",
+    "prenom": "administrateur",
+    "email": "administrateur75@xperwebplus.fr",
+    "telephone": "0612345678",
+    "AdressePostale": "75012",
+    "formationContinue": "Marketing Digital2025",
+    "carteVisite": "directeur",
+    "numserieordinateur": "SN1234567890"
+  },
+  "mandataire": {
+    "raisonSociale": "Test Raison Sociale",
+    "siren": 915142939,
+    "nom": "Doe",
+    "prenom": "John",
+    "email": "mandataire55@xperwebplus.fr",
+    "statut": "Actif",
+    "emailPersonnel": "john.doe@example.com",
+    "telephone": "0123456789",
+    "rue": "1 rue de Test",
+    "codePostal": "75001",
+    "ville": "Paris",
+    "pays": "France",
+    "iban": "FR7612345678901234567890123",
+    "ETP": "5",
+    "datesignature": "2025-09-19",
+    "numeroOrias": "1234567",
+    "oriasCategory": "Courtiers en opérations de banque",
+    "RCpro": "OUI",
+    "carteVisite": "Carte Test",
+    "renouvellementOrias": "2025-09-08",
+    "rcProDate": "2025-09-10",
+    "mediateurConsommation": "2025-09-10",
+    "formationContinueDate": "2025-09-10",
+    "associationPro": "2025-09-09"
+  }
+}

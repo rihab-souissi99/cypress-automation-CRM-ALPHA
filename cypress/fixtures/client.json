@@ -1,0 +1,148 @@
+{
+  "validdata": {
+    "nom": "Dupont",
+    "prenom": "Sophie",
+    "email": "client@xperwebplus.fr",
+    "statut": "Nouveau/Prospect",
+    "telephone": "+33612345678",
+    "source": "Direct",
+    "commentaire": "Contacté lors du salon professionnel. Intéressée par une offre B2B.",
+    "responsable": "mandataire",
+    "dateNaissance": "1990-05-12",
+    "lieuNaissance": "France",
+    "nationalite": "France",
+    "rue": "12 rue des Lilas",
+    "codePostale": "75012",
+    "ville": "Paris",
+    "pays": "France",
+    "etatCivile": "Célibataire",
+    "residencePrincipale": "Propriétaire"
+
+  },
+
+  "invaliddata": {
+    "nom": " ",
+    "prenom": " ",
+    "email": "marine.dupontexample",
+    "statut": " ",
+    "telephone": "12mm",
+    "source": " ",
+    "commentaire": " ",
+    "responsable": " ",
+    "dateNaissance": "2026-05-12",
+    "lieuNaissance": " mm@ 54",
+    "nationalite": " ",
+    "rue": " ",
+    "codePostale": "75m",
+    "ville": "mm@ 54 ",
+    "pays": " ",
+    "etatCivile": " ",
+    "residencePrincipale": " "
+   
+  },
+
+  "existemail": {
+    "nom": "Dupont",
+    "prenom": "Sophie",
+    "email": "superadmin@example.com",
+    "statut": "Nouveau/Prospect",
+    "telephone": "+33612345678",
+    "source": "Direct",
+    "commentaire": "Contacté lors du salon professionnel. Intéressée par une offre B2B.",
+    "responsable": "mandataire",
+    "dateNaissance": "1990-05-12",
+    "lieuNaissance": "France",
+    "nationalite": "France",
+    "rue": "12 rue des Lilas",
+    "codePostale": "75012",
+    "ville": "Paris",
+    "pays": "France",
+    "etatCivile": "Célibataire",
+    "residencePrincipale": "Propriétaire"
+ 
+  },
+
+  "empty": {
+    "nom": " ",
+    "prenom": " ",
+    "email": " ",
+    "statut": " ",
+    "telephone": " ",
+    "source": "",
+    "commentaire": " ",
+    "responsable": " ",
+    "dateNaissance": "",
+    "lieuNaissance": " ",
+    "nationalite": " ",
+    "rue": " ",
+    "codePostale": " ",
+    "ville": " ",
+    "pays": " ",
+    "etatCivile": "",
+    "residencePrincipale": ""
+  
+  },
+
+  "inactiveclient": {
+    "nom": "client",
+    "prenom": "inactive",
+    "email": "inactiveclient@example.com",
+    "statut": "Inactif",
+    "telephone": "+33612345678",
+    "source": "Direct",
+    "commentaire": "Contacté lors du salon professionnel. Intéressée par une offre B2B.",
+    "responsable": "mandataire",
+    "dateNaissance": "2026-05-12",
+    "lieuNaissance": "France",
+    "nationalite": "France",
+    "rue": "12 rue des Lilas",
+    "codePostale": "75012",
+    "ville": "Paris",
+    "pays": "France",
+    "etatCivile": "Célibataire",
+    "residencePrincipale": "Propriétaire"
+  
+  },
+
+  "editvalidclient": {
+    "nom": "client",
+    "prenom": "Xper",
+    "email": "",
+    "statut": "Actif",
+    "telephone": "+33612345678",
+    "source": "Direct",
+    "commentaire": "Contacté lors du salon professionnel. Intéressée par une offre B2B.",
+    "responsable": " ",
+    "dateNaissance": "1990-05-12",
+    "lieuNaissance": "France",
+    "nationalite": "France",
+    "rue": "12 rue des Lilas",
+    "codePostale": "75012",
+    "ville": "Paris",
+    "pays": "France",
+    "etatCivile": "Célibataire",
+    "residencePrincipale": "Propriétaire"
+
+  },
+
+  "validdataProjet": {
+    "nom": "",
+    "prenom": "Client",
+    "email": "client@xperwebplus.fr",
+    "statut": "Nouveau/Prospect",
+    "telephone": "+33612345678",
+    "source": "Direct",
+    "commentaire": "Contacté lors du salon professionnel. Intéressée par une offre B2B.",
+    "responsable": "mandataire",
+    "dateNaissance": "1990-05-12",
+    "lieuNaissance": "France",
+    "nationalite": "France",
+    "rue": "12 rue des Lilas",
+    "codePostale": "75012",
+    "ville": "Paris",
+    "pays": "France",
+    "etatCivile": "Célibataire",
+    "residencePrincipale": " "
+  
+  }
+}

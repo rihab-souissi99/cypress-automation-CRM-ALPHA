@@ -1,0 +1,106 @@
+{
+  "validdata": {
+    "libelle": "Banque Populaire",
+    "typeFinanceur": "FACTOR",
+    "fichier": "img/testJPG.jpg",
+    "commentaire": "Accord de financement obtenu en avril 2024 pour le projet immobilier."
+  },
+  "deletedata": {
+    "libelle": "financeur X",
+    "typeFinanceur": "SUBVENTION",
+    "fichier": "img/testJPG.jpg",
+    "commentaire": "crée un financeur et le supprimé"
+  },
+  "empty": {
+    "libelle": " ",
+    "typeFinanceur": " ",
+    "fichier": " ",
+    "commentaire": " "
+  },
+  "editvalidfinanceur": {
+    "libelle": "InvestCapital Partners",
+    "typeFinanceur": "SOCIÉTÉS EN DIFFICULTÉS",
+    "fichier": "img/testPNG.png",
+    "commentaire": "Lettre d'intention pour un apport en capital de 200 000 €."
+  },
+  "invalidTaillefichier": {
+    "libelle": "Banque Populaire",
+    "typeFinanceur": "FACTOR",
+    "fichier": "img/10mb.pdf",
+    "commentaire": "Accord de financement obtenu en avril 2024 pour le projet immobilier."
+  },
+  "invalidTypeFichier": {
+    "libelle": "Banque Populaire",
+    "typeFinanceur": "CRÉDIT BAIL MOBILIER & LOCATION FINANCIÈRE",
+    "fichier": "img/testExcle.xls",
+    "commentaire": "Accord de financement obtenu en avril 2024 pour le projet immobilier."
+  },
+  "contactfinaceurValidData": {
+    "nom": "Martin",
+    "prenom": "Élise",
+    "email": "elise.martin@example.com",
+    "fonction": "Chargée de projet",
+    "telephone": "+33 6 78 45 12 34",
+    "zoneGéographique": "Occitanie",
+    "pourcentageRemunération": 6.25,
+    "plafond":8000,
+    "commentaire": "Rendez-vous prévu pour la semaine prochaine."
+  },
+  "contactfinaceurInvalidData": {
+    "nom": " ",
+    "prenom": " ",
+    "email": "e+85@example",
+    "fonction": " ",
+    "telephone": "1234567898 ",
+    "zoneGéographique": " ",
+    "pourcentageRemunération": "+1.11",
+    "plafond": 111111111111111111111,
+    "commentaire": " "
+  },
+  "editcontactfinaceur": {
+    "nom": "Lefevre",
+    "prenom": "Camille",
+    "email": "camille.lefevre@example.com",
+    "fonction": "Consultante indépendante",
+    "telephone": "+33 6 22 33 44 55",
+    "zoneGéographique": "Bretagne",
+    "pourcentageRemunération": 4.8,
+    "plafond": 5500,
+    "commentaire": "Disponible uniquement les après-midi."
+  },
+  "emptycontactfinaceur": {
+    "nom": " ",
+    "prenom": " ",
+    "email": " ",
+    "fonction": " ",
+    "telephone": " ",
+    "zoneGéographique": " ",
+    "pourcentageRemunération": " ",
+    "plafond": " ",
+    "commentaire": " "
+  },
+  "typeFinanceurValid": {
+    "libelle": "Particulier",
+    "statut": "Actif"
+  },
+  "typeFinanceurInvalid": {
+    "libelle": "                          ",
+    "statut": "Actif"
+  },
+  "emptytypeFinanceur": {
+    "libelle": " ",
+    "statut": " "
+  },
+  "edittypeFinanceurValid": {
+    "libelle": "Bnaque invest",
+    "statut": "Actif"
+  },
+  "edittypeFinanceurexist": {
+    "libelle": "FACTOR",
+    "statut": "Actif"
+  },
+  "inactivetypeFinanceur": {
+    "libelle": "FACTOR",
+    "statut": "Inactif"
+  }
+}

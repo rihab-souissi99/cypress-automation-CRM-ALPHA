@@ -1,0 +1,16 @@
+{
+    
+    "validdata": {
+        "content": "Meeting with client regarding project updates.",
+       "actionDate": "2025-10-07T14:30"
+    },
+     "empty": {
+        "content": "",
+        "actionDate": ""
+    },
+     "invaliddata": {
+        "content": " ",
+        "actionDate": "2025-40-99T99:99"
+    }
+
+}
